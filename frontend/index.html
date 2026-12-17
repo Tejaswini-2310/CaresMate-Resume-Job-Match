@@ -1,0 +1,735 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CaresMate AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">C</div>
+            <div>
+                <h2>CaresMate <span>AI</span></h2>
+                <small>YOUR CAREER COMPANION</small>
+            </div>
+        </div>
+
+        <div class="sidebar-label">MAIN MENU</div>
+
+        <nav class="sidebar-nav">
+            <a href="#dashboard" class="nav-item active">
+                <i data-lucide="layout-dashboard"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="#analyzer" class="nav-item">
+                <i data-lucide="file-search"></i>
+                <span>Resume Analyzer</span>
+            </a>
+
+            <a href="#chatbot" class="nav-item">
+                <i data-lucide="bot"></i>
+                <span>AI Assistant</span>
+            </a>
+
+            <a href="#challenges" class="nav-item">
+                <i data-lucide="code"></i>
+                <span>Practice Zone</span>
+            </a>
+
+            <a href="#studyResources" class="nav-item">
+                <i data-lucide="book-open"></i>
+                <span>Learning Hub</span>
+            </a>
+
+            <a href="#roadmap" class="nav-item">
+                <i data-lucide="route"></i>
+                <span>Career Roadmap</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-label">ACCOUNT</div>
+
+        <nav class="sidebar-nav">
+            <a href="#resumeImprovement" class="nav-item">
+                <i data-lucide="lightbulb"></i>
+                <span>Resume Tips</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="help-card">
+                <div class="help-icon">
+                    <i data-lucide="headphones"></i>
+                </div>
+                <h3>Need help?</h3>
+                <p>Your AI career companion is always ready to help you.</p>
+                <a href="#chatbot">Ask CaresMate →</a>
+            </div>
+
+            <div class="profile">
+                <div class="profile-avatar">U</div>
+                <div class="profile-info">
+                    <strong>My Account</strong>
+                    <small>Career Explorer</small>
+                </div>
+                <i data-lucide="settings"></i>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content" id="dashboard">
+
+        <!-- TOP HEADER -->
+        <header class="topbar">
+
+            <div class="breadcrumb">
+                <span>Pages</span>
+                <i data-lucide="chevron-right"></i>
+                <strong>Dashboard</strong>
+            </div>
+
+            <div class="topbar-right">
+
+                <div class="search-box">
+                    <i data-lucide="search"></i>
+                    <input type="text" placeholder="Search anything...">
+                    <span>⌘ K</span>
+                </div>
+
+                <button class="icon-button" type="button" aria-label="Notifications">
+                    <i data-lucide="bell"></i>
+                    <span class="notification-dot"></span>
+                </button>
+
+                <div class="top-profile">
+                    <div class="profile-avatar">U</div>
+                    <div>
+                        <strong>Welcome!</strong>
+                        <small>Student</small>
+                    </div>
+                </div>
+
+            </div>
+        </header>
+
+
+        <!-- WELCOME SECTION -->
+        <section class="welcome-section">
+
+            <div>
+                <span class="welcome-tag">YOUR PERSONAL CAREER DASHBOARD</span>
+
+                <h1>Welcome to CaresMate <span>👋</span></h1>
+
+                <p>
+                    Your journey to your dream career starts here.
+                    Analyze, learn, practice and grow with AI.
+                </p>
+            </div>
+
+            <a href="#analyzer" class="primary-button">
+                <i data-lucide="plus"></i>
+                Analyze Resume
+            </a>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="stats-grid">
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon purple">
+                        <i data-lucide="file-check"></i>
+                    </div>
+                    <span class="stat-label">RESUME</span>
+                </div>
+                <h2 id="resumeCount">0</h2>
+                <p>Resume analyses</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon blue">
+                        <i data-lucide="code-2"></i>
+                    </div>
+                    <span class="stat-label">PRACTICE</span>
+                </div>
+                <h2 id="practiceCount">0</h2>
+                <p>Coding practices</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon orange">
+                        <i data-lucide="trophy"></i>
+                    </div>
+                    <span class="stat-label">PROJECTS</span>
+                </div>
+                <h2 id="projectCount">0</h2>
+                <p>Project challenges</p>
+            </article>
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <div class="stat-icon green">
+                        <i data-lucide="clock"></i>
+                    </div>
+                    <span class="stat-label">LEARNING</span>
+                </div>
+                <h2>Start</h2>
+                <p>Your learning journey</p>
+            </article>
+
+        </section>
+
+
+        <!-- RESUME ANALYZER -->
+        <section class="content-grid" id="analyzer">
+
+            <div class="panel analyzer-panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <span class="section-tag">AI POWERED ANALYSIS</span>
+                        <h2>Resume–Job Match Analyzer</h2>
+                        <p>Discover how well your resume matches your dream job.</p>
+                    </div>
+
+                    <div class="heading-icon">
+                        <i data-lucide="scan-search"></i>
+                    </div>
+                </div>
+
+
+                <form id="matchForm">
+
+                    <label class="input-label">Upload Your Resume</label>
+
+                    <label for="resumeFile" class="upload-area" id="uploadArea">
+
+                        <div class="upload-icon">
+                            <i data-lucide="cloud-upload"></i>
+                        </div>
+
+                        <div>
+                            <h3>Drop your resume here</h3>
+                            <p>or <span>browse files</span> from your computer</p>
+                            <small>PDF files only</small>
+                        </div>
+
+                        <input
+                            type="file"
+                            id="resumeFile"
+                            name="resume"
+                            accept=".pdf,application/pdf"
+                            required
+                        >
+
+                    </label>
+
+                    <p id="fileName" class="file-name"></p>
+
+
+                    <label for="jobDescription" class="input-label">
+                        Job Description
+                    </label>
+
+                    <textarea
+                        id="jobDescription"
+                        name="job_description"
+                        rows="6"
+                        maxlength="10000"
+                        placeholder="Paste the job description here..."
+                        required
+                    ></textarea>
+
+
+                    <div class="analyzer-footer">
+
+                        <p>
+                            <i data-lucide="shield-check"></i>
+                            Your resume is processed by your CareerMate backend.
+                        </p>
+
+                        <button
+                            type="submit"
+                            class="primary-button"
+                            id="analyzeButton"
+                        >
+                            Analyze Match
+                            <i data-lucide="arrow-right"></i>
+                        </button>
+
+                    </div>
+
+                    <p id="matchStatus" class="status" role="status"></p>
+
+                </form>
+
+            </div>
+
+
+            <!-- MATCH RESULT -->
+            <div class="panel result-panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <span class="section-tag">YOUR PERFORMANCE</span>
+                        <h2>Last Analysis Result</h2>
+                        <p>Your latest resume matching report.</p>
+                    </div>
+
+                    <i data-lucide="chart-no-axes-combined"></i>
+                </div>
+
+
+                <div class="score-container">
+
+                    <div class="score-ring" id="scoreRing">
+                        <div>
+                            <strong id="matchScore">--%</strong>
+                            <small>Match Score</small>
+                        </div>
+                    </div>
+
+                    <div class="score-description">
+                        <h3 id="scoreMessage">Ready to analyze?</h3>
+                        <p>Your actual matching score will appear here after analysis.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="skill-result">
+
+                    <h3>
+                        <span class="skill-dot green-dot"></span>
+                        Matching Skills
+                    </h3>
+
+                    <div id="matchingSkills" class="skill-tags">
+                        <span class="empty-text">No analysis yet</span>
+                    </div>
+
+                </div>
+
+
+                <div class="skill-result">
+
+                    <h3>
+                        <span class="skill-dot red-dot"></span>
+                        Skills to Improve
+                    </h3>
+
+                    <div id="missingSkills" class="skill-tags">
+                        <span class="empty-text">No analysis yet</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- LEARNING HUB -->
+        <section class="section-block" id="studyResources">
+
+            <div class="section-title">
+                <div>
+                    <span class="section-tag">GROW YOUR SKILLS</span>
+                    <h2>Learning Hub</h2>
+                    <p>Resources to help you improve your missing skills.</p>
+                </div>
+
+                <a href="#studyResources" class="text-link">Explore Learning →</a>
+            </div>
+
+            <div class="learning-grid" id="studyResourcesList">
+
+                <article class="learning-card">
+                    <div class="learning-icon purple">
+                        <i data-lucide="book-open"></i>
+                    </div>
+                    <h3>Learn New Skills</h3>
+                    <p>Analyze your resume to receive personalized learning recommendations.</p>
+                    <a href="#analyzer">Start Learning →</a>
+                </article>
+
+                <article class="learning-card">
+                    <div class="learning-icon blue">
+                        <i data-lucide="graduation-cap"></i>
+                    </div>
+                    <h3>Practice Programming</h3>
+                    <p>Improve your programming knowledge with practical challenges.</p>
+                    <a href="#challenges">Practice Now →</a>
+                </article>
+
+                <article class="learning-card">
+                    <div class="learning-icon orange">
+                        <i data-lucide="target"></i>
+                    </div>
+                    <h3>Career Preparation</h3>
+                    <p>Build the skills required for your target job role.</p>
+                    <a href="#roadmap">View Roadmap →</a>
+                </article>
+
+            </div>
+
+            <div id="studySummary" class="study-summary">
+                Analyze your resume to receive skill-based recommendations.
+            </div>
+
+        </section>
+
+
+        <!-- PRACTICE ZONE -->
+        <section class="section-block" id="challenges">
+
+            <div class="section-title">
+                <div>
+                    <span class="section-tag">TEST YOUR KNOWLEDGE</span>
+                    <h2>Practice Zone</h2>
+                    <p>Learn by solving coding and project challenges.</p>
+                </div>
+            </div>
+
+
+            <div class="practice-grid">
+
+                <div class="panel practice-card">
+
+                    <div class="practice-icon purple">
+                        <i data-lucide="code-2"></i>
+                    </div>
+
+                    <h3>Coding Challenges</h3>
+                    <p>Test your programming skills with coding problems.</p>
+
+                    <label for="quizSkill" class="input-label">
+                        Select a skill
+                    </label>
+
+                    <select id="quizSkill">
+                        <option value="Python">Python</option>
+                        <option value="Java">Java</option>
+                        <option value="SQL">SQL</option>
+                        <option value="HTML">HTML</option>
+                        <option value="CSS">CSS</option>
+                        <option value="JavaScript">JavaScript</option>
+                    </select>
+
+                    <div id="quizContainer"></div>
+
+                    <div class="button-row">
+                        <button type="button" id="checkQuiz" class="primary-button">
+                            Check Answers
+                        </button>
+
+                        <button type="button" id="resetQuiz" class="secondary-button">
+                            Reset
+                        </button>
+                    </div>
+
+                    <p id="quizResult" class="status" role="status"></p>
+
+                </div>
+
+
+                <div class="panel practice-card">
+
+                    <div class="practice-icon orange">
+                        <i data-lucide="folder-kanban"></i>
+                    </div>
+
+                    <h3>Project Challenges</h3>
+                    <p>Build projects and demonstrate your practical knowledge.</p>
+
+                    <form id="projectForm">
+
+                        <input
+                            type="hidden"
+                            id="challengeId"
+                            value="project_student_tracker"
+                        >
+
+                        <label class="input-label">Project Requirements</label>
+
+                        <div class="checklist">
+                            <label>
+                                <input type="checkbox" value="Accept at least three marks">
+                                Accept at least three marks
+                            </label>
+
+                            <label>
+                                <input type="checkbox" value="Calculate the average correctly">
+                                Calculate the average correctly
+                            </label>
+
+                            <label>
+                                <input type="checkbox" value="Display the highest mark">
+                                Display the highest mark
+                            </label>
+
+                            <label>
+                                <input type="checkbox" value="Handle invalid or empty input">
+                                Handle invalid or empty input
+                            </label>
+                        </div>
+
+                        <label for="projectDescription" class="input-label">
+                            Project Description
+                        </label>
+
+                        <textarea
+                            id="projectDescription"
+                            rows="3"
+                            placeholder="Describe your project..."
+                        ></textarea>
+
+                        <label for="projectLink" class="input-label">
+                            GitHub Link (Optional)
+                        </label>
+
+                        <input
+                            type="url"
+                            id="projectLink"
+                            placeholder="https://github.com/..."
+                        >
+
+                        <button type="submit" class="primary-button">
+                            Evaluate Project
+                        </button>
+
+                        <p id="projectStatus" class="status" role="status"></p>
+                        <div id="projectResult" class="project-result"></div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESUME IMPROVEMENT -->
+        <section class="section-block" id="resumeImprovement">
+
+            <div class="section-title">
+                <div>
+                    <span class="section-tag">BUILD A STRONG PROFILE</span>
+                    <h2>Resume Improvement Tips</h2>
+                    <p>Small improvements can make your resume more effective.</p>
+                </div>
+            </div>
+
+            <div class="tips-grid">
+
+                <article class="tip-card">
+                    <span>01</span>
+                    <h3>Highlight Your Skills</h3>
+                    <p>Include relevant technical and soft skills that you can demonstrate.</p>
+                </article>
+
+                <article class="tip-card">
+                    <span>02</span>
+                    <h3>Show Your Projects</h3>
+                    <p>Explain what you built, the technologies used and your contribution.</p>
+                </article>
+
+                <article class="tip-card">
+                    <span>03</span>
+                    <h3>Add Achievements</h3>
+                    <p>Include certifications, internships and measurable accomplishments.</p>
+                </article>
+
+                <article class="tip-card">
+                    <span>04</span>
+                    <h3>Keep It Professional</h3>
+                    <p>Use clear headings, readable formatting and concise descriptions.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CAREER ROADMAP -->
+        <section class="section-block" id="roadmap">
+
+            <div class="section-title">
+                <div>
+                    <span class="section-tag">PLAN YOUR FUTURE</span>
+                    <h2>Your Career Roadmap</h2>
+                    <p>Turn your skill gaps into achievable learning goals.</p>
+                </div>
+            </div>
+
+            <div class="panel roadmap-panel">
+
+                <div id="roadmapSummary">
+                    Analyze your resume to generate a roadmap based on your missing skills.
+                </div>
+
+                <div id="roadmapList" class="roadmap-list">
+
+                    <div class="roadmap-step">
+                        <div class="step-number">01</div>
+                        <div>
+                            <h3>Analyze Your Current Skills</h3>
+                            <p>Discover your strengths and skill gaps.</p>
+                        </div>
+                    </div>
+
+                    <div class="roadmap-step">
+                        <div class="step-number">02</div>
+                        <div>
+                            <h3>Learn and Practice</h3>
+                            <p>Work on skills that match your career goals.</p>
+                        </div>
+                    </div>
+
+                    <div class="roadmap-step">
+                        <div class="step-number">03</div>
+                        <div>
+                            <h3>Build Projects</h3>
+                            <p>Demonstrate your knowledge through practical work.</p>
+                        </div>
+                    </div>
+
+                    <div class="roadmap-step">
+                        <div class="step-number">04</div>
+                        <div>
+                            <h3>Prepare for Opportunities</h3>
+                            <p>Improve your resume and interview readiness.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- AI CHATBOT -->
+        <section class="section-block" id="chatbot">
+
+            <div class="section-title">
+                <div>
+                    <span class="section-tag">YOUR AI CAREER COMPANION</span>
+                    <h2>CareerMate AI Assistant</h2>
+                    <p>Ask questions and get guidance for your career journey.</p>
+                </div>
+            </div>
+
+            <div class="panel chatbot-panel">
+
+                <div class="chat-header">
+
+                    <div class="chat-avatar">
+                        <i data-lucide="bot"></i>
+                    </div>
+
+                    <div>
+                        <h3>CareerMate AI</h3>
+                        <small>Career Assistant</small>
+                    </div>
+
+                    <span class="online-status">● Online</span>
+
+                </div>
+
+
+                <div id="chatMessages" class="chat-messages" aria-live="polite">
+
+                    <div class="chat-bubble assistant">
+                        Hello! Welcome to CareerMate AI.
+
+                        I can help you with resume improvement,
+                        internships, programming, placements and
+                        career planning.
+
+                        How can I help you today?
+                    </div>
+
+                </div>
+
+
+                <form id="chatForm" class="chat-form">
+
+                    <textarea
+                        id="chatInput"
+                        rows="2"
+                        maxlength="4000"
+                        placeholder="Ask me anything about your career..."
+                        required
+                    ></textarea>
+
+                    <button type="submit" id="sendChat" class="primary-button">
+                        Send
+                        <i data-lucide="send"></i>
+                    </button>
+
+                </form>
+
+                <p id="chatStatus" class="status" role="status"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <div class="footer-logo">
+                <div class="logo-icon">C</div>
+                <strong>CareerMate AI</strong>
+            </div>
+
+            <p>Learn continuously. Build projects. Grow confidently.</p>
+
+            <span>© 2026 CareerMate AI</span>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
+<script>
+    if (window.lucide) {
+        lucide.createIcons();
+    }
+</script>
+
+</body>
+</html>
